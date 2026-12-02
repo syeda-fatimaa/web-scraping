@@ -1,0 +1,14 @@
+
+requests
+pandas
+beautifulsoup4
+lxml
+tqdm
+yake
+fastapi
+uvicorn
+pandas
+scikit-learn
+scipy
+joblib
+numpy
